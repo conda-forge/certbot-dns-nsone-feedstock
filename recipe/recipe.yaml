@@ -1,5 +1,5 @@
 context:
-  version: "5.11.0"
+  version: "5.12.0"
 
 package:
   name: certbot-dns-nsone
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-nsone/certbot_dns_nsone-${{ version }}.tar.gz
-  sha256: ac021d690197af13206582e59233e82e237f4a5f7f4ec5b9ffdd0911208caf6d
+  sha256: 0704f297f15530ce3c993e335a730dd4770c7d20eda30d8933c3ebfac18f75ac
 
 build:
   noarch: python
